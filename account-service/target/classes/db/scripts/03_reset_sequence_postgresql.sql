@@ -1,0 +1,2 @@
+ALTER SEQUENCE accounts_id_seq RESTART WITH 6;
+ALTER SEQUENCE transactions_id_seq RESTART WITH 5;
